@@ -1,7 +1,7 @@
 {
-  "version": "v2.7",
-  "url": "https://github.com/bingfeng1345/shangjia/releases/download/v2.7/sub-tool-v2.7.exe",
-  "sha256": "1caaf94a8c27d8e12b596bd06a2ed204aaef662d1d22b97d5011bb6ddd090111",
-  "note": "v2.7 新增 Lotmi 板鞋（女/男/情侣），平台显示改名 Lotmi",
-  "updated": "2026-12-03 17:56"
+  "version": "v2.9",
+  "url": "https://github.com/bingfeng1345/shangjia/releases/download/v2.9/sub-tool-v2.9.exe",
+  "sha256": "f522f6ade49939dac31be045c2f9f5692c06ac8579ef634de10832f1535b6d6f",
+  "note": "修复问题 / 新增规则",
+  "updated": "2026-12-03 21:44"
 }

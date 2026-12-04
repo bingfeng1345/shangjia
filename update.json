@@ -1,7 +1,7 @@
 {
-  "version": "v2.9.8",
-  "url": "https://github.com/bingfeng1345/shangjia/releases/download/v2.9.8/sub-tool-v2.9.8.exe",
-  "sha256": "904e38699a24c0f99813db25a786ee7127c20d92f77e65dfa8bc92fc9f01e19d",
+  "version": "v2.9.16",
+  "url": "https://github.com/bingfeng1345/shangjia/releases/download/v2.9.16/sub-tool-v2.9.16.exe",
+  "sha256": "55b6396a5393d46d83e59024930fae3a65457a58843a6b4b7a4420b733144df3",
   "note": "修复问题 / 新增规则",
-  "updated": "2026-12-04 03:49"
+  "updated": "2026-12-04 21:50"
 }
